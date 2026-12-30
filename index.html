@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/pixi.js@8/dist/pixi.min.js"></script>
+    <script defer type="module" src="./build/index.js"></script>
+</head>
+<body>
+    <div id="container">
+        <canvas id="mapCanvas"></canvas>
+        <div id="settingsPanel">
+            <div class="settingsContainer">
+                <input type="number" name="seedInput" id="seedInput">
+                <label for="keepSeedCheckbox" style="cursor: pointer;">
+                    <input type="checkbox" name="keepSeed" id="keepSeedCheckbox">
+                    Keep Seed
+                </label>
+                <button id="resetInputs">reset</button>
+                <span>press Space to generate</span>
+            </div>
+            <div id="altInputContainer" class="settingContainer">
+                <h2>Altitude</h2>
+            </div>
+            <div id="tempInputContainer" class="settingContainer">
+                <h2>Temperature</h2>
+            </div>
+            <div id="moistInputContainer" class="settingContainer">
+                <h2>Moisture</h2>
+            </div>
+
+            <div class="settingsCointainer">
+                <label for="show-map-checkbox" style="cursor: pointer;">
+                    <input type="radio" name="showMapNoise" id="show-map-checkbox" checked>
+                    Show Map
+                </label>
+                <label for="show-altitude-checkbox" style="cursor: pointer;">
+                    <input type="radio" name="showMapNoise" id="show-altitude-checkbox">
+                    Show Altitude Map
+                </label>
+                <label for="show-temperature-checkbox" style="cursor: pointer;">
+                    <input type="radio" name="showMapNoise" id="show-temperature-checkbox">
+                    Show Temperature Map
+                </label>
+                <label for="show-moisture-checkbox" style="cursor: pointer;">
+                    <input type="radio" name="showMapNoise" id="show-moisture-checkbox">
+                    Show Moiusture Map
+                </label>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
